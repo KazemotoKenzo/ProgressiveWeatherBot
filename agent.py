@@ -6,7 +6,7 @@ from google.genai import types
 
 MODEL_GEMINI_2_0_FLASH = "gemini-2.0.flash"
 
-def get_weather(city: str) -> gict:
+def get_weather(city: str) -> dict:
     """
     Retrieves the current weather report for a specified city.
     
@@ -44,5 +44,5 @@ root_agent = Agent(
                 "If the tool returns an error, inform the user politely. "
                 "If the tool is successful, present the weather report clearly.",
     tools=[get_weather]
-    
+
 )
